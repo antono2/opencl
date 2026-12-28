@@ -1,4 +1,4 @@
-# Local validation — 2026-10-14
+# Historical validation — 2026-10-14
 
 Validated on Linux with V 0.5.2, GCC and TinyCC, and an NVIDIA GeForce GTX 1060
 6GB. These results describe this checkout, not a cross-platform certification.
