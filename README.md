@@ -220,3 +220,6 @@ Keep vendored OpenCL headers and their upstream license notices intact.
 
 See [tested profiles and read-only diagnostics](docs/compatibility.md) for
 compiler/dependency versions, setup recovery actions and upgrade checks.
+
+See the [October 2026 validation report](docs/validation.md) for historical
+generator and device checks.
